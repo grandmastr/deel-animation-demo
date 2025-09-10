@@ -1,0 +1,106 @@
+/* CSS for DeelTabs component */
+:root {
+    --wrapper-container-height: 56px;
+    --wrapper-container-border-color: #1b1b1b29;
+    --wrapper-container-border-width: 2px;
+    --wrapper-container-border-radius: 200px;
+    --wrapper-container-padding: 0 0.5rem;
+}
+
+.wrapper-container {
+    padding: var(--wrapper-container-padding);
+    border-radius: var(--wrapper-container-border-radius);
+    border: var(--wrapper-container-border-width) solid var(--wrapper-container-border-color);
+    height: var(--wrapper-container-height);
+    display: grid;
+    place-items: center;
+    width: fit-content;
+}
+
+
+.wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    margin: 0 auto;
+    border-radius: inherit;
+
+}
+
+.list {
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 8px;
+    border-radius: inherit;
+}
+
+.button {
+    display: flex;
+    height: 40px;
+    align-items: center;
+    gap: 8px;
+    border-radius: 200px;
+    padding: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    width: fit-content;
+    outline-color: #fef0d8;
+    outline-width: 0;
+    position: relative;
+    z-index: 20;
+}
+
+.button.button-overlay {
+    color: white;
+}
+
+.tab-indicator {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background: #1b1b1d;
+    left: 0;
+    border-radius: 200px;
+    z-index: 10;
+    transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1), width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+.outer-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #1b1b1d;
+}
+
+.tabs-wrapper {
+    display: flex;
+    gap: 16px;
+}
+
+.tab {
+    position: relative;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #666;
+    list-style: none;
+}
+
+.tab span {
+    position: relative;
+    color: #333;
+}
+
+.tab-highlight {
+    position: absolute;
+    inset: 0;
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
